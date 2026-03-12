@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kopi Nusantara – Kopi Lokal Terbaik</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">&#9749; Kopi Nusantara</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">Tentang</a>
+        <a href="#menu">Menu</a>
+        <a href="#testimonial">Ulasan</a>
+        <a href="#contact">Kontak</a>
+        <a href="#contact" class="btn-nav">Pesan Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="badge">100% Biji Kopi Lokal</span>
+      <h1>Rasakan Cita Rasa<br /><span>Kopi Asli Nusantara</span></h1>
+      <p>Dari kebun pilihan di Aceh, Toraja, dan Flores – langsung ke cangkirmu. Setiap tegukan membawa cerita.</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+        <a href="#about" class="btn btn-outline">Tentang Kami</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll ke bawah</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-item" data-aos>
+        <h3 class="counter" data-target="2500">0</h3>
+        <p>Pelanggan Puas</p>
+      </div>
+      <div class="stat-item" data-aos>
+        <h3 class="counter" data-target="15">0</h3>
+        <p>Varian Kopi</p>
+      </div>
+      <div class="stat-item" data-aos>
+        <h3 class="counter" data-target="8">0</h3>
+        <p>Tahun Berpengalaman</p>
+      </div>
+      <div class="stat-item" data-aos>
+        <h3 class="counter" data-target="3">0</h3>
+        <p>Cabang Aktif</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-img" data-aos>
+        <div class="img-box">
+          <div class="img-placeholder">
+            <span>&#9749;</span>
+          </div>
+          <div class="tag-box">
+            <strong>Sejak 2017</strong>
+            <span>Hadir untuk pecinta kopi</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text" data-aos>
+        <span class="section-label">Tentang Kami</span>
+        <h2>Kami Percaya Kopi Lokal Tak Kalah dengan Kopi Impor</h2>
+        <p>Kopi Nusantara lahir dari kecintaan kami pada kekayaan kopi Indonesia. Kami bekerja sama langsung dengan para petani kopi pilihan di berbagai daerah untuk menghadirkan biji kopi berkualitas premium.</p>
+        <p>Setiap cangkir yang kami sajikan melewati proses seleksi ketat – dari panen, pengolahan, hingga roasting – agar kamu mendapatkan pengalaman rasa terbaik.</p>
+        <ul class="about-list">
+          <li>&#10003; Biji kopi single origin & blended</li>
+          <li>&#10003; Roasting segar setiap minggu</li>
+          <li>&#10003; Bebas bahan pengawet</li>
+          <li>&#10003; Mendukung petani lokal</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Hubungi Kami</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Menu Kami</span>
+        <h2>Pilihan Kopi Terbaik</h2>
+        <p>Temukan varian kopi favorit kamu dari berbagai daerah di Indonesia</p>
+      </div>
+
+      <div class="menu-filter">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="espresso">Espresso</button>
+        <button class="filter-btn" data-filter="manual">Manual Brew</button>
+        <button class="filter-btn" data-filter="cold">Cold Brew</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+
+        <div class="menu-card" data-category="espresso" data-aos>
+          <div class="card-img espresso-bg">
+            <span class="card-icon">&#9749;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tag">Espresso</div>
+            <h3>Espresso Aceh Gayo</h3>
+            <p>Kopi arabika pilihan dari dataran tinggi Gayo dengan cita rasa bold dan aroma buah-buahan tropis.</p>
+            <div class="card-footer">
+              <span class="price">Rp 28.000</span>
+              <button class="btn-order">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="manual" data-aos>
+          <div class="card-img manual-bg">
+            <span class="card-icon">&#9749;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tag">Manual Brew</div>
+            <h3>Pour Over Flores</h3>
+            <p>Diseduh dengan teknik pour over untuk menonjolkan keasaman lembut dan karakter unik kopi Flores.</p>
+            <div class="card-footer">
+              <span class="price">Rp 35.000</span>
+              <button class="btn-order">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="cold" data-aos>
+          <div class="card-img cold-bg">
+            <span class="card-icon">&#10052;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tag">Cold Brew</div>
+            <h3>Cold Brew Toraja</h3>
+            <p>Proses cold brew 18 jam menghasilkan minuman kopi yang halus, segar, dan rendah keasaman.</p>
+            <div class="card-footer">
+              <span class="price">Rp 38.000</span>
+              <button class="btn-order">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="espresso" data-aos>
+          <div class="card-img espresso-bg2">
+            <span class="card-icon">&#9749;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tag">Espresso</div>
+            <h3>Cappuccino Sumatera</h3>
+            <p>Espresso robusta Sumatera yang kuat dipadukan dengan susu steam berbusa lembut dan creamy.</p>
+            <div class="card-footer">
+              <span class="price">Rp 32.000</span>
+              <button class="btn-order">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="manual" data-aos>
+          <div class="card-img manual-bg2">
+            <span class="card-icon">&#9749;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tag">Manual Brew</div>
+            <h3>V60 Java Preanger</h3>
+            <p>Single origin dari pegunungan Jawa Barat, menghadirkan rasa coklat gelap dengan aftertaste manis.</p>
+            <div class="card-footer">
+              <span class="price">Rp 33.000</span>
+              <button class="btn-order">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="cold" data-aos>
+          <div class="card-img cold-bg2">
+            <span class="card-icon">&#10052;</span>
+          </div>
+          <div class="card-body">
+            <div class="card-tag">Cold Brew</div>
+            <h3>Nitro Cold Brew</h3>
+            <p>Cold brew nitrogen yang menghasilkan tekstur creamy alami dan buih lembut tanpa tambahan susu.</p>
+            <div class="card-footer">
+              <span class="price">Rp 42.000</span>
+              <button class="btn-order">+ Pesan</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIAL ===== -->
+  <section class="testimonial section" id="testimonial">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Ulasan Pelanggan</span>
+        <h2>Apa Kata Mereka?</h2>
+      </div>
+      <div class="testi-grid">
+
+        <div class="testi-card" data-aos>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Kopi Gayo-nya benar-benar juara! Aromanya kuat tapi rasanya smooth banget. Sekarang sudah jadi langganan rutin saya setiap pagi."</p>
+          <div class="testi-author">
+            <div class="avatar">RD</div>
+            <div>
+              <strong>Rizky Dwi</strong>
+              <span>Pelanggan Setia, Jakarta</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card featured" data-aos>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Pertama kali coba Cold Brew Toraja dan langsung jatuh cinta. Rasanya unik, tidak terlalu pahit, cocok banget buat yang belum terbiasa kopi hitam."</p>
+          <div class="testi-author">
+            <div class="avatar">SN</div>
+            <div>
+              <strong>Sari Ningrum</strong>
+              <span>Food Blogger, Bandung</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card" data-aos>
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Pelayanannya ramah dan pesanan selalu tepat waktu. Kopi Flores-nya membuat saya makin cinta produk lokal Indonesia!"</p>
+          <div class="testi-author">
+            <div class="avatar">BH</div>
+            <div>
+              <strong>Budi Hartono</strong>
+              <span>Pengusaha, Surabaya</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info" data-aos>
+        <span class="section-label">Kontak</span>
+        <h2>Mari Ngobrol Sambil Kopi</h2>
+        <p>Punya pertanyaan atau ingin pesan dalam jumlah besar? Hubungi kami – kami siap membantu!</p>
+        <ul class="contact-list">
+          <li>
+            <span class="icon">&#128205;</span>
+            <span>Jl. Kopi Raya No. 17, Menteng, Jakarta Pusat</span>
+          </li>
+          <li>
+            <span class="icon">&#128222;</span>
+            <span>+62 812-3456-7890</span>
+          </li>
+          <li>
+            <span class="icon">&#128231;</span>
+            <span>halo@kopinusantara.id</span>
+          </li>
+          <li>
+            <span class="icon">&#128336;</span>
+            <span>Senin – Sabtu: 08.00 – 21.00 WIB</span>
+          </li>
+        </ul>
+        <div class="social-links">
+          <a href="#" class="social-btn">Instagram</a>
+          <a href="#" class="social-btn">WhatsApp</a>
+          <a href="#" class="social-btn">Tokopedia</a>
+        </div>
+      </div>
+      <div class="contact-form" data-aos>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" placeholder="Nama kamu..." required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="email@kamu.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Keperluan</label>
+            <select id="subject">
+              <option value="">Pilih keperluan...</option>
+              <option>Pemesanan Kopi</option>
+              <option>Kerjasama / Reseller</option>
+              <option>Pertanyaan Umum</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Pesan</label>
+            <textarea id="message" rows="4" placeholder="Tulis pesanmu di sini..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Kirim Pesan &#10132;</button>
+          <div class="form-success" id="formSuccess">
+            &#10003; Pesan berhasil dikirim! Kami akan segera menghubungi kamu.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">&#9749; Kopi Nusantara</a>
+        <p>Merayakan kekayaan kopi Indonesia, satu cangkir di setiap waktu.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#testimonial">Ulasan</a>
+        <a href="#contact">Kontak</a>
+      </div>
+      <div class="footer-links">
+        <h4>Produk</h4>
+        <a href="#">Kopi Aceh Gayo</a>
+        <a href="#">Kopi Toraja</a>
+        <a href="#">Kopi Flores</a>
+        <a href="#">Cold Brew</a>
+      </div>
+      <div class="footer-links">
+        <h4>Ikuti Kami</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">WhatsApp</a>
+        <a href="#">Tokopedia</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Kopi Nusantara. Dibuat dengan &#10084; untuk pecinta kopi Indonesia.</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
